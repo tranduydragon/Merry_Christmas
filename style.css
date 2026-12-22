@@ -1,0 +1,202 @@
+/* ===== 1. KHAI BÁO BIẾN MÀU ===== */
+:root {
+    --bg-card: rgba(255, 255, 255, 0.78); /* nền trắng trong mờ nhẹ để lộ ảnh thiên nhiên */
+    --text-main: #1f2937;
+    --text-muted: #4b5563;
+    --primary: #007acc;
+    --primary-dark: #005f9e;
+    --border-color: rgba(255, 255, 255, 0.65);
+}
+
+/* ===== 2. THIẾT LẬP CHUNG ===== */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    /* CHÈN ẢNH NỀN THIÊN NHIÊN: */
+    background-image:
+        linear-gradient(rgba(244, 247, 251, 0.35), rgba(244, 247, 251, 0.35)), /* lớp phủ sáng nhẹ cho dịu mắt */
+        url('images/nen_thien_nhien.jpg'); /* đường dẫn đến ảnh của bạn */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* ảnh giữ nguyên khi cuộn trang, tạo cảm giác mượt mà */
+
+    color: var(--text-main);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 32px 16px;
+}
+
+/* ===== 3. PHẦN TIÊU ĐỀ (HEADER) ===== */
+.header {
+    background: linear-gradient(135deg, rgba(0, 122, 204, 0.86), rgba(0, 95, 158, 0.9));
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 24px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px); /* làm mờ nhẹ phần ảnh nền phía sau */
+}
+
+.header h1 {
+    margin: 0 0 8px;
+    font-size: 2.1rem;
+    letter-spacing: 1px;
+    font-weight: 800;
+}
+
+.header p {
+    margin: 0;
+    font-size: 1.1rem;
+    opacity: 0.95;
+}
+
+/* ===== 4. CÁC MỤC NỘI DUNG (CARD TRẮNG MỜ) ===== */
+main section {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 26px 32px;
+    margin-top: 24px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(8px);
+}
+
+h2 {
+    margin-top: 0;
+    color: var(--primary-dark);
+    border-bottom: 2px solid var(--primary);
+    padding-bottom: 8px;
+    font-size: 1.5rem;
+}
+
+h3 {
+    margin-top: 24px;
+    margin-bottom: 10px;
+    color: #111827;
+    font-size: 1.2rem;
+}
+
+ul, ol {
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* ===== 5. MỤC LỤC ===== */
+#table-of-contents {
+    background-color: rgba(240, 247, 255, 0.78);
+    border-color: rgba(188, 217, 245, 0.85);
+}
+
+#table-of-contents a {
+    color: var(--primary-dark);
+    text-decoration: none;
+    font-weight: 500;
+    display: inline-block;
+    transition: transform 0.2s, color 0.2s;
+}
+
+#table-of-contents a:hover {
+    color: var(--primary);
+    transform: translateX(6px);
+}
+
+/* ===== 6. NÚT TẢI & ĐƯỜNG DẪN ===== */
+a {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+.dowload-btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 22px;
+    border-radius: 8px;
+    margin: 10px 0 14px;
+    box-shadow: 0 4px 12px rgba(0, 122, 204, 0.25);
+    transition: background-color 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+
+.dowload-btn:hover {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 122, 204, 0.35);
+}
+
+/* ===== 7. HÌNH ẢNH & VIDEO ===== */
+figure {
+    margin: 20px 0;
+    text-align: center;
+}
+
+img,
+video {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 12px auto 8px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* ===== 8. CHÂN TRANG (FOOTER) ===== */
+footer {
+    background-color: rgba(30, 41, 59, 0.86); /* tối đậm, trong mờ đồng bộ */
+    color: #f1f5f9;
+    text-align: center;
+    padding: 32px 24px;
+    margin-top: 28px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+}
+
+footer h2 {
+    color: #ffffff;
+    border-bottom: none;
+    margin-bottom: 6px;
+    font-size: 1.4rem;
+}
+
+footer hr {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 16px auto;
+    max-width: 240px;
+}
+
+footer p {
+    margin: 4px 0;
+    font-size: 0.92rem;
+    color: #cbd5e1;
+}
